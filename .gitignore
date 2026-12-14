@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 数据与模型文件（体积大，建议用 Git LFS 或网盘）
+data/
+models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.gguf
+*.h5
+*.onnx
+
+# 日志
+*.log
+
+# 操作系统
+Thumbs.db
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
